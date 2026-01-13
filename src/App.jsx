@@ -46,7 +46,7 @@ function App() {
 
      
     <div className='bg-black text-white h-screen p-4 overflow-auto'>
-       <h1 className='text-5xl mb-3 text-center font-bold'>Pinterest</h1>
+       <h1 className='text-5xl mb-3 text-center font-bold text-red-500'>Pinterest</h1>
 
       <div className='flex flex-wrap gap-3  justify-center '>
         {printUserData}
